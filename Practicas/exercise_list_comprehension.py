@@ -1,5 +1,12 @@
 """
 EJERCICIO DE HACKERANK
+
+Nos dan 3 numeros de unas coordenadas "x", "y" y "z"; tenemos que hallar todas las
+permutaciones de las posibles coordenadas donde cada valor "x", "y" y "z" de va 
+desde cero (0) hasta el numero de la coordenada. 
+
+Luego debemos mostrar en pantalla todas las permutaciones tal que
+la suma de "x", "y" y "z" de cada coordenada debe ser diferente a "n"
 """
 if __name__ == "__main__":
     x = int(input())
