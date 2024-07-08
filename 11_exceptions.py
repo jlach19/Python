@@ -6,6 +6,7 @@ number_two = '1'
 # try except
 
 try:
+    #Codigo que se intenta ejecutar
     print(number_one + number_two)
     print('No se ha producido un error')
 except:
@@ -74,7 +75,18 @@ try:
     print('No se ha producido un error')
 except ValueError as error: # error es una variable donde se guardara el error
     print(error)
-except Exception as exceptionError: # es cualquier otra excepcion
+except Exception as exceptionError: # es cualquier otra excepcion. La clase base es Exception
     print(exceptionError)
 # Observemos que siempre debemos escribir de primero las clases mas hijas hasta las mas padres
+
+def divide_by(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError:
+        return 0
+    except Exception as e:
+        print(e, 'Something went wrong!')
+
+ans = divide_by(10,0)
+print(ans)
 
