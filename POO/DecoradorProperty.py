@@ -27,7 +27,8 @@ print(nombre)
 
 """ 
 ESTE CODIGO NOS ARROJARA UN ERROR PORQUE HACE QUE SE BORRE EL ATRIBUTO Y AL IMPRIMIRLO OBVIAMENTE NO LO ENCONTRARA
-el "del" funcionara porque existe le @nombre.deleter, si no entonces no funciona
+el "del" funcionara porque existe el @nombre.deleter, si no entonces no funciona
+
 del jose.nombre
 
 nombre = jose.nombre

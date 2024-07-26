@@ -1,4 +1,4 @@
-# Aqui lo que ahremos es importar de un modulo alguna clase.
+# Aqui lo que haremos es importar de un modulo alguna clase.
 # Tenemos un modulo con la clase Persona, entonces lo que haremos sera:
 
 from moduloImportar import Persona
