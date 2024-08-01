@@ -13,4 +13,4 @@ class Auto:
         print('Conduciendo')
 
 mi_auto = Auto()
-mi_auto.conducir() # Aqui hay abstraccion porque con un simplem metodo existe un proceso interno dentro de la clase un poco mas complejo
+mi_auto.conducir() # Aqui hay abstraccion porque con un simple metodo existe un proceso interno dentro de la clase un poco mas complejo

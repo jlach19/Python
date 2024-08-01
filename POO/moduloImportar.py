@@ -1,4 +1,4 @@
-# Este es la copia del archivo donde se explica property pero lo usaremos ahora como un modulo que sera importado
+# Este es la copia del archivo donde se explica property pero lo usaremos ahora como un modulo que sera importado en el fichero 06_modules_classes
 class Persona:
     def __init__(self, nombre):
         self.__nombre = nombre
