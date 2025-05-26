@@ -4,7 +4,7 @@ if seleccion == 1:
     def d():
         animal = "elephant"
         def e():
-            nonlocal animal # Aqui estoy haciendo que la variable animal que vamos usar en esta funcion no se tome como local y por lo tanto acceder al valor de animal previamente declarado
+            nonlocal animal # Aqui estoy haciendo que la variable animal que vamos usar en esta funcion no se tome como local pero a su vez es una variable que no es global porque es una variable que esta dentro de una funcion y por lo tanto accederemos  al valor de animal previamente declarado
             animal = "giraffe" 
             print("Inside nested function: " + animal)
 
@@ -49,7 +49,7 @@ elif seleccion == 3:
 elif seleccion == 4:
     #create a function:
     def myfunction():
-      global x
+      global x # En este caso estamos creando una variable "x" que ahora sera global, pero la keyword global tambien permite modificar variable globales que ya han sido creadas
       x = "hello"
 
     #execute the function:
