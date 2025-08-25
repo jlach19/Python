@@ -20,6 +20,10 @@ class Perro:
 def hacer_sonido(animal):
     print(animal.sonido())
 
+# Funcion Polimorfica
+def hacer_sonido(animal):
+    print(animal.sonido())
+
 gato = Gato()
 perro = Perro()
 
@@ -36,4 +40,6 @@ tren = Tren()
 print(carro.sonido())
 print(tren.sonido())
 
-
+print()
+# Ejecutando sonidos con funcion polimorfica
+hacer_sonido(carro)
