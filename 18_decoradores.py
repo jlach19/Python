@@ -29,7 +29,7 @@ def imprimir():
 
 imprimir()
 
-# Decorador con argumentos variables
+# Decorador con funcion que tiene argumentos variables
 
 def my_decorator(func):
     def func_dec(*args, **kwargs): # Se escriben los args porque la funcion que usaremos dentro de este bloque de codigo tiene parametros arbitrarios. Debemos indicarlo tanto a esta parte como a la func que tenemos como parametro inicialmente
